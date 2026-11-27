@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Conheça, Confira, Recorra · Trilha Jurídica</title>
+<meta name="description" content="Jogo de tabuleiro sobre direitos do cidadão: 10 áreas do direito, 240 situações reais, quiz Verdade ou Mito e o artigo de lei de cada resposta.">
+<meta name="theme-color" content="#1B2230">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/LemonMilk-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/Poppins-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="logo" href="./" aria-label="Trilha Jurídica: início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="26" width="12" height="12" rx="2"/><rect x="14" y="14" width="12" height="12" rx="2" class="l2"/><rect x="26" y="2" width="12" height="12" rx="2"/></svg>
+      <span>Trilha Jurídica</span>
+    </a>
+    <div class="top-right">
+      <div class="voice-wrap">
+        <button type="button" class="voice-btn" id="voiceBtn" aria-expanded="false" aria-controls="voicePanel" title="Narração com duas vozes"><span id="voiceIcon">🗣️</span><span class="vb-txt" id="voiceTxt">Narração</span></button>
+        <div class="voice-panel" id="voicePanel" hidden>
+          <div class="vp-head"><b>Narração com duas vozes</b>
+            <label class="switch"><input type="checkbox" id="voiceToggle"><span></span><em class="sr">Ligar narração</em></label></div>
+          <p class="vp-desc">Uma voz lê a afirmação de cada casa e outra explica os seus direitos.</p>
+          <label class="vp-row"><span class="vdot v1">1</span><span>Voz da afirmação</span><select id="voice1"></select></label>
+          <label class="vp-row"><span class="vdot v2">2</span><span>Voz da explicação</span><select id="voice2"></select></label>
+          <label class="vp-row"><span class="vdot">⏩</span><span>Velocidade</span><select id="voiceRate"><option value="0.85">Devagar</option><option value="1" selected>Normal</option><option value="1.15">Rápida</option></select></label>
+          <div class="vp-foot"><button type="button" class="btn ghost sm" id="voiceTest">▶ Testar vozes</button><span class="vp-note" id="voiceNote"></span></div>
+        </div>
+      </div>
+      <button type="button" class="icon-btn" id="soundBtn" aria-pressed="true" title="Ligar ou desligar efeitos sonoros">🔊</button>
+      <div class="attend" title="Contador deste aparelho: aumenta a cada reinício para o próximo visitante">
+        <strong id="attendCount">0</strong><span>cidadãos<br>atendidos</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <!-- TELA INICIAL -->
+  <section id="homeScreen">
+    <div class="hero">
+      <div class="hero-bg" aria-hidden="true" id="heroBg"></div>
+      <div class="wrap hero-in">
+        <p class="eyebrow">Guia prático de direitos para o cidadão</p>
+        <h1 id="heroTitle"><span>Conheça, Confira, Recorra</span></h1>
+        <p class="lede"><b>Conheça</b> os direitos do dia a dia. <b>Confira</b> se a informação é confiável. <b>Recorra</b> ao órgão certo. Role o dado, ande pelas casas, responda ao quiz e descubra o que a lei diz.</p>
+        <ul class="stats" aria-label="Números do jogo">
+          <li><strong>10</strong><span>áreas do direito</span></li>
+          <li><strong>240</strong><span>situações reais</span></li>
+          <li><strong>60</strong><span>perguntas de quiz</span></li>
+          <li><strong>54</strong><span>leis com link oficial</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="setup">
+        <div class="setup-head">
+          <span class="step-n">1</span>
+          <div>
+            <h2 class="h-step">Quem vai jogar?</h2>
+            <p class="muted">De 1 a 4 jogadores. Toque no bichinho para trocar o avatar.</p>
+          </div>
+          <div class="seg" role="radiogroup" aria-label="Número de jogadores" id="playerSeg">
+            <button type="button" role="radio" aria-checked="true" data-n="1">1</button>
+            <button type="button" role="radio" aria-checked="false" data-n="2">2</button>
+            <button type="button" role="radio" aria-checked="false" data-n="3">3</button>
+            <button type="button" role="radio" aria-checked="false" data-n="4">4</button>
+          </div>
+        </div>
+        <div class="players-setup" id="playerNames"></div>
+      </div>
+
+      <div class="section-head">
+        <span class="step-n">2</span>
+        <div>
+          <h2 class="h-step">Escolha a área do direito</h2>
+          <p class="muted">Cada área tem um tabuleiro com formato e cenário próprios: 36 casas, 24 situações reais e 4 perguntas de quiz.</p>
+        </div>
+      </div>
+      <div class="area-grid" id="areaGrid"></div>
+
+      <div class="how">
+        <h2 class="h-sec">Como jogar</h2>
+        <ol class="how-list">
+          <li><b>Role o dado.</b> Seu peão anda o número de casas sorteado.</li>
+          <li><b>Leia a afirmação</b> da casa em que caiu: é uma situação real do dia a dia.</li>
+          <li><b>Descubra seus direitos,</b> a quem recorrer e o artigo de lei, com link para o texto oficial.</li>
+          <li><b>Some pontos.</b> Cada carta lida vale 1, cada acerto no quiz vale 2. Ganha quem tiver mais pontos.</li>
+        </ol>
+        <div class="tile-legend" id="tileLegend"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TELA DO TABULEIRO -->
+  <section id="gameScreen" hidden>
+    <div class="game-band" id="gameBand">
+      <div class="wrap game-head">
+        <button type="button" class="btn ghost-light sm" id="backBtn">← Áreas</button>
+        <span class="game-emoji" id="gameEmoji" aria-hidden="true"></span>
+        <div class="game-title">
+          <p class="eyebrow light" id="gameEyebrow"></p>
+          <h2 id="gameTitle"></h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap game">
+      <div class="board-card" id="boardCard">
+        <svg id="board" viewBox="0 0 1200 1000" role="img" aria-label="Tabuleiro"></svg>
+        <p class="board-tip">Toque nos desenhos do cenário para descobrir curiosidades.</p>
+      </div>
+
+      <aside class="panel" aria-label="Controles do jogo">
+        <div class="turn" id="turnBox"></div>
+        <div class="dice-row">
+          <div class="dice" id="dice" data-face="1" aria-hidden="true">
+            <i class="pip tl"></i><i class="pip tr"></i><i class="pip ml"></i><i class="pip cc"></i><i class="pip mr"></i><i class="pip bl"></i><i class="pip br"></i>
+          </div>
+          <button type="button" class="btn roll" id="rollBtn">Rolar o dado</button>
+        </div>
+        <p class="roll-msg" id="rollMsg" aria-live="polite">&nbsp;</p>
+
+        <div class="score">
+          <span class="label">Placar</span>
+          <ul class="players" id="playersList"></ul>
+        </div>
+
+        <div class="progress">
+          <div class="progress-top"><span class="label">Direitos descobertos</span><strong id="progNum">0 / 24</strong></div>
+          <div class="bar"><span id="progBar"></span></div>
+        </div>
+
+        <div class="legend" id="gameLegend"></div>
+
+        <button type="button" class="btn ghost sm full" id="resetBtn">Reiniciar para o próximo visitante</button>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <dl class="about">
+      <div><dt>Tema</dt><dd>Conheça, Confira, Recorra: guia prático de direitos para o cidadão. Quais direitos básicos conhecer, como identificar e conferir informação jurídica confiável e a que órgão recorrer em cada caso.</dd></div>
+      <div><dt>Campanha</dt><dd>Trilha Jurídica: educação em direitos e acesso à informação jurídica.</dd></div>
+      <div><dt>Criadores · Grupo 07</dt><dd>Gabriel Lima da Silva, Kauan Sani de Oliveira Camilo, Pedro Augusto Oliveira Assunção (responsável), Pedro Henrique Caetano e Vittor Hugo Cangussú Moura.</dd></div>
+      <div><dt>Orientação</dt><dd>Prof. Me. Matheus Fernando de Arruda e Silva.</dd></div>
+      <div><dt>Origem</dt><dd>Projeto de extensão universitária do Curso de Direito da Faculdade de Americana (FAM): Atividade de Extensão na Educação Superior VII (2026), projeto “Direito na Prática: Difusão e Cidadania”, turma 8º B Noturno. Apresentado no Integra FAM em 14/11/2026.</dd></div>
+      <div><dt>Documentação</dt><dd><a href="manual/">Manual completo (ABNT)</a> · <a href="https://github.com/a2clickagencia/trilha-juridica" target="_blank" rel="noopener">código-fonte no GitHub</a>.</dd></div>
+      <div><dt>Fonte das leis</dt><dd>Os trechos de lei exibidos nas cartas foram extraídos do repositório aberto <a href="https://github.com/ctresb/leis" target="_blank" rel="noopener">github.com/ctresb/leis</a> (textos compilados, conferidos em novembro de 2026). Os links levam ao texto oficial no Planalto ou no portal normas.leg.br.</dd></div>
+      <div><dt>Bibliografia</dt><dd>BRASIL. Decreto nº 591, de 6 de julho de 1992. Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais. Promulgação. Brasília, DF: Presidência da República, 1992. Disponível em: <a href="http://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0591.htm" target="_blank" rel="noopener">planalto.gov.br</a>. Acesso em: 14 out. 2026. A lista completa das normas consultadas está no Manual de Assuntos.</dd></div>
+    </dl>
+    <p class="disclaimer">Conteúdo educativo com base na legislação vigente; não substitui a orientação de um profissional para o seu caso.</p>
+  </div>
+</footer>
+
+<div class="overlay" id="cardOverlay" hidden>
+  <article class="card" id="card" role="dialog" aria-modal="true" aria-labelledby="cardTitle" tabindex="-1"></article>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

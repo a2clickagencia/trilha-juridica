@@ -1,0 +1,61 @@
+﻿area;n;afirmacao;gabarito;explicacao
+Trabalhista;1;Quem trabalha mais de 6 horas por dia tem direito a pelo menos 1 hora de intervalo.;Verdade;É o que diz a CLT, art. 71.
+Trabalhista;2;O empregador pode descontar até 15% do salário pelo vale-transporte.;Mito;O desconto máximo é de 6% do salário-base (Lei 7.418/1985).
+Trabalhista;3;A gestante não pode ser demitida sem justa causa até 5 meses após o parto.;Verdade;ADCT, art. 10, II, b.
+Trabalhista;4;Férias não concedidas no prazo devem ser pagas em dobro.;Verdade;CLT, art. 137.
+Trabalhista;5;Quem saiu da empresa tem 5 anos para entrar com ação trabalhista.;Mito;O prazo é de 2 anos após o fim do contrato, cobrando os últimos 5 anos (CF, art. 7º, XXIX).
+Trabalhista;6;Faltas com atestado médico podem ser descontadas do salário.;Mito;Faltas justificadas por atestado não podem ser descontadas (Lei 605/1949).
+Consumidor;1;Comprando pela internet, posso desistir em até 7 dias sem dar motivo.;Verdade;Direito de arrependimento (CDC, art. 49).
+Consumidor;2;"Se a loja diz que o produto ""não tem garantia"", não tenho garantia nenhuma.";Mito;A garantia legal de 30 ou 90 dias existe sempre (CDC, arts. 24 e 26).
+Consumidor;3;Cobrança indevida paga deve ser devolvida em dobro.;Verdade;CDC, art. 42, parágrafo único.
+Consumidor;4;A loja pode exigir que eu compre um seguro para liberar o crediário.;Mito;Isso é venda casada, proibida pelo CDC, art. 39, I.
+Consumidor;5;Nome negativado pode ficar no cadastro por até 10 anos.;Mito;O limite é de 5 anos (CDC, art. 43, §1º).
+Consumidor;6;Contrato de adesão deve ter letra de tamanho mínimo 12.;Verdade;CDC, art. 54, §3º.
+Previdenciário;1;O INSS liga pedindo senha para liberar benefício.;Mito;O INSS não pede senha nem cobra para liberar benefício.
+Previdenciário;2;O BPC paga um salário mínimo à pessoa idosa de baixa renda, mesmo sem contribuição.;Verdade;"CF, art. 203, V; Lei 8.742/1993, art. 20."
+Previdenciário;3;Benefício negado pode ser contestado com recurso em até 30 dias.;Verdade;Pelo Meu INSS (Lei 8.213/1991, art. 126).
+Previdenciário;4;Quem para de contribuir perde a proteção no mesmo dia.;Mito;Mantém a qualidade de segurado por pelo menos 12 meses (Lei 8.213/1991, art. 15).
+Previdenciário;5;O salário-maternidade dura 120 dias.;Verdade;Lei 8.213/1991, art. 71.
+Previdenciário;6;Dá para receber duas aposentadorias do INSS ao mesmo tempo.;Mito;A lei proíbe acumular duas aposentadorias do INSS (Lei 8.213/1991, art. 124).
+Cível;1;Contrato feito só de palavra não tem nenhum valor.;Mito;"Em regra, contrato verbal vale; o difícil é provar (CC, art. 107)."
+Cível;2;A multa por atraso no condomínio pode ser de 10%.;Mito;O limite é de 2% (CC, art. 1.336, §1º).
+Cível;3;Sem pacto antenupcial, o regime do casamento é a comunhão parcial.;Verdade;CC, art. 1.640.
+Cível;4;O locador pode exigir fiador e caução ao mesmo tempo.;Mito;Só uma garantia por contrato (Lei 8.245/1991, art. 37).
+Cível;5;Em regra, o único imóvel onde a família mora não pode ser penhorado.;Verdade;Lei 8.009/1990, art. 1º.
+Cível;6;Herdeiro paga as dívidas do falecido além do valor da herança.;Mito;Só responde até o valor da herança (CC, art. 1.792).
+Penal;1;Ficar em silêncio pode ser usado como confissão.;Mito;O silêncio não importa em confissão (CPP, art. 186).
+Penal;2;O preso deve ser levado ao juiz em até 24 horas.;Verdade;Audiência de custódia (CPP, art. 310).
+Penal;3;A polícia pode entrar em casa sem mandado em caso de flagrante.;Verdade;CF, art. 5º, XI.
+Penal;4;Ameaça por mensagem de celular não é crime.;Mito;Ameaça por qualquer meio é crime (CP, art. 147).
+Penal;5;Racismo prescreve depois de 20 anos.;Mito;Racismo é imprescritível (CF, art. 5º, XLII).
+Penal;6;A vítima tem direito de ser avisada da prisão e da soltura do acusado.;Verdade;CPP, art. 201, §2º.
+Tributário;1;Despesas médicas podem ser deduzidas do IR sem limite de valor.;Verdade;Lei 9.250/1995, art. 8º, II, a.
+Tributário;2;Curso de idiomas entra na dedução de educação.;Mito;Cursos livres e de idiomas não são dedutíveis.
+Tributário;3;Pensão alimentícia recebida paga Imposto de Renda.;Mito;O STF decidiu que não incide IR (ADI 5.422).
+Tributário;4;A Receita manda e-mail com link para regularizar o CPF.;Mito;A Receita não envia links por e-mail: é golpe.
+Tributário;5;Herança paga imposto estadual, o ITCMD.;Verdade;CF, art. 155, I.
+Tributário;6;O Fisco tem 5 anos para cobrar um imposto já constituído.;Verdade;CTN, art. 174.
+Criança e Adolescente;1;Toda cidade deve ter Conselho Tutelar.;Verdade;É o órgão local de proteção (ECA, art. 131).
+Criança e Adolescente;2;Os pais podem usar castigo físico para educar.;Mito;O ECA proíbe castigo físico (art. 18-A).
+Criança e Adolescente;3;Menor de 16 anos pode viajar para outro estado com a avó sem autorização judicial.;Verdade;Basta comprovar o parentesco (ECA, art. 83, §1º).
+Criança e Adolescente;4;Vender bebida alcoólica a adolescente é só infração administrativa.;Mito;É crime (ECA, art. 243).
+Criança e Adolescente;5;Creche para crianças de 0 a 5 anos é dever do Estado.;Verdade;"ECA, art. 54, IV; CF, art. 208, IV."
+Criança e Adolescente;6;Gestante que entrega o bebê para adoção pela Justiça comete crime.;Mito;É um direito garantido pelo ECA, art. 19-A.
+Pessoa Idosa;1;Plano de saúde pode cobrar mais só porque a pessoa fez 60 anos.;Mito;É proibido (Estatuto da Pessoa Idosa, art. 15, §3º).
+Pessoa Idosa;2;A partir dos 70 anos, votar é facultativo.;Verdade;CF, art. 14, §1º, II, b.
+Pessoa Idosa;3;Pessoa idosa tem direito a acompanhante quando internada.;Verdade;Estatuto, art. 16.
+Pessoa Idosa;4;Ficar com o cartão do aposentado como garantia de dívida é permitido.;Mito;É crime (Estatuto, art. 104).
+Pessoa Idosa;5;Ônibus urbano é gratuito a partir dos 60 anos em todo o país.;Mito;"A lei federal garante a partir dos 65 (art. 39); algumas cidades ampliam."
+Pessoa Idosa;6;Processos de pessoas com 60 anos ou mais têm prioridade.;Verdade;Estatuto, art. 71.
+Trânsito;1;Pedestre na faixa tem prioridade de passagem.;Verdade;CTB, art. 70.
+Trânsito;2;Mexer no celular parado no semáforo não é infração.;Mito;Segurar ou manusear o celular dirigindo é gravíssima (CTB, art. 252).
+Trânsito;3;O cinto é obrigatório também no banco de trás.;Verdade;CTB, art. 65.
+Trânsito;4;Para ultrapassar uma bicicleta, basta 50 cm de distância.;Mito;O mínimo é 1,5 m (CTB, art. 201).
+Trânsito;5;Fugir do local do acidente para escapar da responsabilidade é crime.;Verdade;CTB, art. 305.
+Trânsito;6;Criança de 8 anos pode ir na garupa da moto se usar capacete.;Mito;É proibido levar menor de 10 anos na moto (CTB, art. 244, V).
+Digital;1;Posso pedir que uma empresa apague os dados que dei com meu consentimento.;Verdade;LGPD, art. 18, VI.
+Digital;2;Empresa que sofre vazamento não precisa avisar ninguém.;Mito;Deve comunicar a ANPD e os titulares (LGPD, art. 48).
+Digital;3;Cyberbullying é crime com pena maior que o bullying presencial.;Verdade;CP, art. 146-A, parágrafo único.
+Digital;4;Ofensa publicada em rede social tem a mesma pena da feita pessoalmente.;Mito;A pena é aplicada em triplo (CP, art. 141, §2º).
+Digital;5;A operadora pode cortar a internet mesmo sem dívida.;Mito;Só por débito (Marco Civil, art. 7º, IV).
+Digital;6;Contas de crianças até 16 anos devem estar ligadas à conta de um responsável.;Verdade;ECA Digital (Lei 15.211/2025), art. 24.

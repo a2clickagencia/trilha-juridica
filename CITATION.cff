@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Se usar este software ou seu conteúdo, cite-o como abaixo."
+title: "Trilha Jurídica: educação em direitos e acesso à informação jurídica"
+abstract: "Jogo de tabuleiro digital sobre direitos do cidadão (Conheça, Confira, Recorra), nascido como projeto de extensão universitária do Curso de Direito da Faculdade de Americana (FAM) — Atividade de Extensão na Educação Superior VII (2026), projeto 'Direito na Prática: Difusão e Cidadania'. Orientação: Prof. Me. Matheus Fernando de Arruda e Silva."
+type: software
+version: "3.0"
+date-released: "2026-11-27"
+url: "https://trilha-juridica.pages.dev"
+repository-code: "https://github.com/a2clickagencia/trilha-juridica"
+authors:
+  - given-names: "Gabriel Lima"
+    family-names: "da Silva"
+    affiliation: "Faculdade de Americana (FAM), Curso de Direito"
+  - given-names: "Kauan Sani"
+    family-names: "de Oliveira Camilo"
+    affiliation: "Faculdade de Americana (FAM), Curso de Direito"
+  - given-names: "Pedro Augusto"
+    family-names: "Oliveira Assunção"
+    affiliation: "Faculdade de Americana (FAM), Curso de Direito"
+  - given-names: "Pedro Henrique"
+    family-names: "Caetano"
+    affiliation: "Faculdade de Americana (FAM), Curso de Direito"
+  - given-names: "Vittor Hugo"
+    family-names: "Cangussú Moura"
+    affiliation: "Faculdade de Americana (FAM), Curso de Direito"
+contact:
+  - given-names: "Matheus Fernando"
+    family-names: "de Arruda e Silva"
+    affiliation: "Faculdade de Americana (FAM) — orientador"
+keywords: ["educação em direitos", "acesso à justiça", "extensão universitária", "gamificação", "linguagem simples"]

@@ -1,0 +1,158 @@
+/* Trilha Jurídica · folha de estilo para documentos acadêmicos (ABNT NBR 14724)
+   Títulos: LEMON MILK · Texto: Poppins · Núcleo da marca: grafite, bordô, papel, ouro velho */
+@font-face{font-family:"Lemon Milk";src:url("../assets/fonts/LemonMilk-Bold.woff") format("woff");font-weight:700}
+@font-face{font-family:"Lemon Milk";src:url("../assets/fonts/LemonMilk-Medium.woff") format("woff");font-weight:500}
+@font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Regular.woff") format("woff");font-weight:400}
+@font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Italic.woff") format("woff");font-weight:400;font-style:italic}
+@font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Medium.woff") format("woff");font-weight:500}
+@font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-SemiBold.woff") format("woff");font-weight:600}
+@font-face{font-family:"Poppins";src:url("../assets/fonts/Poppins-Bold.woff") format("woff");font-weight:700}
+
+:root{
+  --ink:#1B2230; --ink2:#465063; --muted:#7A8190; --brand:#7A2E25; --gold:#A88442;
+  --paper:#F6F3EC; --line:#DDD7CA; --soft:#F4E8E5;
+  --head:"Lemon Milk","Arial Black",sans-serif; --body:"Poppins","Segoe UI",Arial,sans-serif;
+}
+/* ABNT NBR 14724: A4; margens 3 cm (superior e esquerda) e 2 cm (inferior e direita) */
+@page{size:A4;margin:3cm 2cm 2cm 3cm}
+@page capa{margin:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:var(--body);font-size:12pt;line-height:1.5;color:var(--ink);text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+p{margin:0 0 .5em;text-indent:1.25cm}
+p.ni,li p,td p,.box p,.fonte,.legenda{text-indent:0}
+a{color:var(--brand);text-decoration:none;word-break:break-word}
+b,strong{font-weight:600}
+ul,ol{margin:.2em 0 .7em;padding-left:1.4cm}
+li{margin:.15em 0}
+.pb{break-before:page}
+.keep{break-inside:avoid}
+
+/* ---------- Capa (elemento externo, não numerado) ---------- */
+.capa{page:capa;width:210mm;height:296.5mm;position:relative;background:var(--ink);color:#fff;overflow:hidden;text-align:center;text-indent:0}
+.capa *{text-indent:0}
+.capa .faixa{position:absolute;left:0;right:0;top:0;height:8mm;background:var(--brand)}
+.capa .inst{position:absolute;top:26mm;left:20mm;right:20mm;font:600 12pt/1.5 var(--body);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.capa .autores{position:absolute;top:56mm;left:20mm;right:20mm;font:400 11pt/1.6 var(--body);color:rgba(255,255,255,.9)}
+.capa .simbolo{position:absolute;top:100mm;left:0;right:0}
+.capa .simbolo svg{width:34mm;height:34mm;margin:0 auto;display:block}
+.capa .titulo{position:absolute;top:146mm;left:18mm;right:18mm}
+.capa h1{font:700 30pt/1.1 var(--head);letter-spacing:.06em;margin:0;color:#fff;text-transform:uppercase}
+.capa .sub{font:500 13pt/1.45 var(--body);margin-top:6mm;color:rgba(255,255,255,.88)}
+.capa .lema{font:500 11pt/1 var(--head);letter-spacing:.14em;color:var(--gold);margin-top:7mm}
+.capa .local{position:absolute;bottom:22mm;left:0;right:0;font:600 12pt/1.5 var(--body);letter-spacing:.12em;text-transform:uppercase}
+.capa .ed{position:absolute;bottom:14mm;left:0;right:0;font:400 9pt/1.4 var(--body);color:rgba(255,255,255,.6)}
+
+/* ---------- Folha de rosto ---------- */
+.rosto{height:24.6cm;position:relative;text-align:center}
+.rosto p{text-indent:0}
+.rosto .autores{font-weight:500;text-transform:uppercase;letter-spacing:.04em;line-height:1.5}
+.rosto .titulo{margin-top:5.2cm;font:700 17pt/1.2 var(--head);letter-spacing:.05em;text-transform:uppercase}
+.rosto .sub{font:500 12pt/1.5 var(--body);margin-top:.3cm}
+.rosto .natureza{margin:2.2cm 0 0 8cm;width:8cm;text-align:justify;font-size:10pt;line-height:1.2}
+.rosto .local{position:absolute;bottom:0;left:0;right:0;text-transform:uppercase;font-weight:600;letter-spacing:.06em}
+
+/* ---------- Títulos (ABNT NBR 6024: numeração progressiva) ---------- */
+h1.sec,h1.nn{font:700 13pt/1.3 var(--head);letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin:0 0 1.2em;text-align:left;break-before:page;break-after:avoid}
+h1.nn{text-align:center}
+h1.sec .n{color:var(--brand);margin-right:.5em}
+h1.sec::after{content:"";display:block;width:2.2cm;height:3px;background:var(--brand);margin-top:.45em}
+h2{font:700 12pt/1.4 var(--body);margin:1.4em 0 .6em;text-align:left;break-after:avoid;color:var(--ink)}
+h2 .n{color:var(--brand);margin-right:.45em}
+h3{font:600 12pt/1.4 var(--body);font-style:italic;margin:1.1em 0 .45em;text-align:left;break-after:avoid;color:var(--ink2)}
+h3 .n{margin-right:.45em}
+
+/* ---------- Citações longas (NBR 10520: recuo 4 cm, fonte menor, espaço simples) ---------- */
+blockquote{margin:.8em 0 .9em 4cm;font-size:10pt;line-height:1.15;text-align:justify}
+blockquote p{text-indent:0}
+
+/* ---------- Quadros e tabelas (título acima, fonte abaixo) ---------- */
+.fig{margin:1em 0 1.1em;break-inside:avoid}
+.fig.flow{break-inside:auto}
+.fig .tit{font-size:10pt;line-height:1.3;text-align:center;margin-bottom:.4em;text-indent:0}
+.fig .tit b{font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:9.5pt;line-height:1.3;text-align:left}
+th{background:var(--ink);color:#fff;font-weight:600;padding:5px 6px;vertical-align:bottom;font-size:9pt}
+td{border:1px solid var(--line);padding:4px 6px;vertical-align:top}
+tr{break-inside:avoid}
+thead{display:table-header-group}
+tbody tr:nth-child(even) td{background:#FAF8F3}
+.fonte{font-size:9pt;line-height:1.3;margin-top:.35em;text-align:left}
+td.c,th.c{text-align:center}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+.mono,code{font-family:Consolas,"Cascadia Mono","Courier New",monospace;font-size:.88em}
+pre{font-family:Consolas,"Cascadia Mono","Courier New",monospace;font-size:8.6pt;line-height:1.35;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--brand);padding:8px 10px;white-space:pre-wrap;text-align:left;break-inside:avoid;margin:.6em 0 1em}
+
+/* ---------- Caixas de destaque (guia de leitura por perfil) ---------- */
+.box{border:1px solid var(--line);border-left:4px solid var(--brand);background:var(--paper);padding:.55em .8em;margin:.8em 0 1em;font-size:10.5pt;line-height:1.4;break-inside:avoid;text-align:left}
+.box .bt{font:700 9.5pt/1.3 var(--head);letter-spacing:.06em;color:var(--brand);margin-bottom:.25em;text-transform:uppercase}
+.box.gold{border-left-color:var(--gold)}
+.box.ink{border-left-color:var(--ink)}
+.perfis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:.6em 0 1em}
+.perfis .box{margin:0}
+
+/* ---------- Elementos pré-textuais ---------- */
+.resumo p{text-indent:0;line-height:1.5}
+.kw{margin-top:1em;text-indent:0}
+.lista{list-style:none;padding:0;margin:0}
+.lista li{display:flex;align-items:baseline;gap:.3em;margin:.25em 0;line-height:1.35}
+.lista li .t{flex:0 1 auto}
+.lista li .d{flex:1 1 auto;border-bottom:1px dotted var(--muted);transform:translateY(-.25em);min-width:1em}
+.lista li .p{flex:0 0 auto;min-width:1.4em;text-align:right}
+.sumario li.l1{font-weight:700;margin-top:.45em}
+.sumario li.l1 .t{font-family:var(--head);font-size:10.5pt;letter-spacing:.04em}
+.sumario li.l2{padding-left:0}
+.sumario li.l3{font-style:italic;padding-left:0}
+.sumario .num{display:inline-block;min-width:1.35cm;color:var(--brand);font-weight:600}
+.sumario li.l1 .num{min-width:1.35cm}
+.siglas td:first-child{white-space:nowrap;font-weight:600;width:28%}
+.siglas td{border:none;border-bottom:1px solid var(--line);padding:2px 4px}
+.siglas tbody tr:nth-child(even) td{background:none}
+
+/* ---------- Referências (NBR 6023: alinhadas à esquerda, espaço simples, separadas por linha) ---------- */
+.refs p{text-indent:0;text-align:left;line-height:1.15;margin:0 0 1em}
+.refs a{color:var(--brand)}
+.refs h2{margin-top:1.6em}
+
+/* ---------- Árvore de pastas ---------- */
+.tree{font-family:Consolas,"Cascadia Mono",monospace;font-size:8.8pt;line-height:1.4;white-space:pre;background:var(--paper);border:1px solid var(--line);padding:8px 10px;text-align:left;break-inside:avoid;margin:.6em 0 1em}
+
+/* ---------- Áreas ---------- */
+.areahead{display:flex;align-items:center;gap:10px;color:#fff;padding:8px 12px;border-radius:8px;margin:1.2em 0 .6em;break-after:avoid;text-indent:0}
+.areahead .e{width:30px;height:30px;background:#fff;border-radius:7px;display:grid;place-items:center;font-size:17px}
+.areahead b{font:700 11pt/1.2 var(--head);letter-spacing:.05em;text-transform:uppercase}
+.areahead span{font-size:9pt;opacity:.92;margin-left:auto}
+.small{font-size:9pt}
+.qr{display:inline-block;text-align:center;font-size:8.5pt;line-height:1.3;width:4.2cm;vertical-align:top;margin:0 .25cm .3cm 0}
+.qr img{width:3.4cm;height:3.4cm;display:block;margin:0 auto .15cm}
+/* alíneas (NBR 6024): letra minúscula seguida de parêntese */
+ol[type="a"]{list-style:none;counter-reset:al;padding-left:1.4cm}
+ol[type="a"]>li{counter-increment:al;position:relative}
+ol[type="a"]>li::before{content:counter(al,lower-alpha) ")";position:absolute;left:-.7cm}
+.sumario li.l2 .t,.sumario li.l1 .t{display:flex}
+.sumario .num{flex:0 0 auto}
+.capa .simbolo{top:106mm}.capa .simbolo svg{width:28mm;height:28mm}.capa .titulo{top:142mm}
+
+/* ---------- versão de tela (web) ---------- */
+@media screen{
+  html{background:#ECE7DC}
+  body{max-width:880px;margin:0 auto;padding:0 28px 80px;background:#fff;box-shadow:0 0 40px rgba(27,34,48,.08)}
+  .webbar{position:sticky;top:0;z-index:5;margin:0 -28px 0;padding:10px 28px;background:#1B2230;color:#fff;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font:500 13px/1.3 var(--body);text-align:left}
+  .webbar a{color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:5px 11px;white-space:nowrap}
+  .webbar a:hover{background:#7A2E25;border-color:#7A2E25}
+  .webbar b{font-family:var(--head);letter-spacing:.06em;margin-right:auto}
+  .capa{width:auto;height:auto;margin:0 -28px;padding:48px 24px 40px}
+  .capa .faixa{height:8px}
+  .capa>div{position:static!important;margin:0 0 22px}
+  .rosto{height:auto;padding:40px 0}
+  .rosto .local{position:static;margin-top:30px}
+  .rosto .natureza{margin:30px 0 0 auto;width:min(8cm,100%)}
+  h1.sec,h1.nn{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+  .fig{overflow-x:auto}
+  .lista li .p{display:none}
+  .lista li .d{border:none}
+  .perfis{grid-template-columns:1fr}
+  @media (min-width:700px){.perfis{grid-template-columns:1fr 1fr}}
+  blockquote{margin-left:min(4cm,12vw)}
+  p{text-align:left}
+}
+@media screen and (max-width:600px){body{padding:0 16px 60px}.webbar,.capa{margin-left:-16px;margin-right:-16px}ol,ul{padding-left:1.2em}}
